@@ -1,12 +1,12 @@
-# TuneVision Support (Android XR)
+# TuneVision Support (Android)
 
-**Welcome to TuneVision Support.** We are here to help you get the most out of your musical playground on Android XR.
+**Welcome to TuneVision Support.** We are here to help you get the most out of your musical playground on Android phones, tablets and Android XR.
 
 ## Supported Devices
 
-Android XR headsets, such as the Samsung Galaxy XR.
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
-TuneVision opens in a window, beside your other apps. You can also show it larger, on its own, in Full Space (see Settings below). Play standing or seated.
+On a phone or tablet, TuneVision fills the screen in landscape; turn the device either way up. On a headset, TuneVision opens in a window, beside your other apps. You can also show it larger, on its own, in Full Space (see Settings below). Play standing or seated.
 
 ## Frequently Asked Questions
 
@@ -18,7 +18,7 @@ Look at a key and pinch, or point at it with your hand and pinch. Keep pinching 
 **How do I change instrument?**
 Pick one in the instrument bar along the top of the window. When there are more instruments than the window is wide, slide the bar sideways. A velvet curtain closes and opens on the new instrument.
 
-**Can I make the window bigger?**
+**Can I make the window bigger?** (headset)
 Yes. Drag a corner of the window to resize it, or move it by its bar, as with any app on your headset. TuneVision fills the window at any size. For the largest view, open **Settings → Window → Full Space**; **Back to Home Space** returns it to a window beside your other apps.
 
 ### Instruments
@@ -41,7 +41,7 @@ Each of the other nine instruments can be opened 10 times for free. The number o
 When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase, or the Full Orchestra Bundle unlocks every instrument, including every new instrument we add in future updates. Purchases go through Google Play's own purchase screen, with Google's parental controls.
 
 **My purchase is missing.**
-Make sure the headset is online and signed in to the Google account that made the purchase, then reopen TuneVision: it asks Google Play for your purchases each time it opens. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
+Make sure the phone, tablet or headset is online and signed in to the Google account that made the purchase, then reopen TuneVision: it asks Google Play for your purchases each time it opens. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
 
 ### Stickers
 
@@ -58,7 +58,7 @@ Open the sticker book from the first button in the instrument bar. Stickers are 
 ### Settings
 
 **Where are the settings?**
-The last button in the instrument bar. There you can switch between a window and Full Space, send us feedback, open this page and the privacy policy, and see the app's version and credits.
+The last button in the instrument bar. There you can send us feedback, switch between a window and Full Space (on a headset), open this page and the privacy policy, and see the app's version and credits.
 
 ### Data and Privacy
 
@@ -68,14 +68,14 @@ None that we can see. Your stickers and free tries are stored on the device only
 ### Troubleshooting
 
 **There is no sound.**
-Check the headset's volume. TuneVision plays alongside other apps' sound.
+Check the device's volume. TuneVision plays alongside other apps' sound.
 
-**Nothing happens when I pinch a key.**
-Make sure you are looking or pointing at the TuneVision window, and pinch firmly.
+**Nothing happens when I tap or pinch a key.**
+On a phone or tablet, tap the key itself; swipe down from the top only to show the system bars. On a headset, make sure you are looking or pointing at the TuneVision window, and pinch firmly.
 
 **The App is crashing or not responding.**
 1. Close the App and reopen it.
-2. Make sure your headset is up to date.
+2. Make sure your device is up to date.
 3. Update TuneVision to the latest version from Google Play.
 4. If the issue persists, contact us (see below).
 
@@ -87,8 +87,8 @@ If you need further assistance or have feedback, we would love to hear from you.
 - **GitHub Issues:** [github.com/Meshy-SC/TuneVision/issues](https://github.com/Meshy-SC/TuneVision/issues)
 
 When contacting support, please include:
-- Your headset model
-- Its Android XR version
+- Your device model (phone, tablet or headset)
+- Its Android version
 - The App version (from **Settings → About**)
 - A description of the issue
 - Screenshots, if applicable

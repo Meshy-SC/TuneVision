@@ -1,8 +1,8 @@
-# TuneVision Privacy Policy — Android XR
+# TuneVision Privacy Policy — Android (phones, tablets and Android XR)
 
 - **App:** TuneVision (TuneVision: Musical Playground on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 15, 2026
+- **Last updated:** December 14, 2026
 
 ---
 
@@ -22,7 +22,7 @@ TuneVision ("the app") is a musical instrument game published on Google Play by 
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers TuneVision on Android XR devices. The versions for Meta Quest and for Apple devices have their own policies.
+This policy covers TuneVision from Google Play on Android phones, tablets and Android XR devices. The versions for Meta Quest and for Apple devices have their own policies.
 
 ---
 
@@ -40,9 +40,11 @@ What happens:
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
-### 2.2 Your hands and the window
+### 2.2 Your touches
 
-TuneVision runs in a window, beside your other apps or on its own in Full Space. Android XR turns your pinches and taps into touches on that window, and the app receives only where on its window you touch, to play the key there. It never receives camera images, information about your room, the shape of your hands, where your eyes look or where your head is, and it saves nothing about your touches.
+On a phone or tablet, the app receives only where on its screen you touch, to play the key there, and saves nothing about your touches. It never uses the camera, the microphone or your location.
+
+On Android XR, TuneVision runs in a window, beside your other apps or on its own in Full Space. Android XR turns your pinches and taps into touches on that window, and the app receives only where on its window you touch, to play the key there. It never receives camera images, information about your room, the shape of your hands, where your eyes look or where your head is, and it saves nothing about your touches.
 
 ### 2.3 Emails you send us
 
@@ -90,7 +92,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Where you touch the window | Not kept: used on the spot to play the key. |
+| Where you touch the screen or window | Not kept: used on the spot to play the key. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. The record of days played keeps the last 14 only. |
 | Emails you send us | While we handle your request (section 2.3). |
 
@@ -153,7 +155,7 @@ TuneVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-TuneVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android XR, Google Play and Google Play's purchases as described in section 2.
+TuneVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play's purchases as described in section 2.
 
 ---
 
@@ -183,4 +185,4 @@ If we change this policy, we will publish the new version here and update the "L
 
 ---
 
-*TuneVision is not affiliated with Google LLC. Android XR and Google Play are trademarks of Google LLC.*
+*TuneVision is not affiliated with Google LLC. Android, Android XR and Google Play are trademarks of Google LLC.*

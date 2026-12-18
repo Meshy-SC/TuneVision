@@ -4,7 +4,7 @@
 
 ## Supported Devices
 
-Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
+Android phones and tablets running Android 10 or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 On a phone or tablet, TuneVision fills the screen in landscape; turn the device either way up. On a headset, TuneVision opens in a window, beside your other apps. You can also show it larger, on its own, in Full Space (see Settings below). Play standing or seated.
 

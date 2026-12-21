@@ -1,15 +1,17 @@
 # TuneVision Support
 
+> This page has moved: https://meshy-sc.github.io/TuneVision/support/
+
 **Welcome to TuneVision Support.** We are here to help you get the most out of your musical experience.
 
 ## Supported Platforms
 
 TuneVision is available on the following Apple platforms:
 
-- **iOS 17+** — iPhone
-- **iPadOS 17+** — iPad
-- **macOS 14+** — Mac
-- **visionOS 1+** — Apple Vision Pro
+- **iOS 26+** — iPhone
+- **iPadOS 26+** — iPad
+- **macOS 26+** — Mac
+- **visionOS 26+** — Apple Vision Pro
 
 ## Frequently Asked Questions
 
@@ -19,20 +21,20 @@ TuneVision is available on the following Apple platforms:
 Tap any instrument button on the screen to produce a note. Each instrument has its own unique layout and sound. Multi-touch is supported, so you can play chords and drum fills with multiple fingers at once.
 
 **Which instruments are free?**
-Piano, Xylophone, and Drums are completely free to play with no limits. Six additional instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and Cat Piano) can be unlocked through in-app purchases.
+Piano, Xylophone, and Drums are completely free to play with no limits. Twelve more instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be unlocked through in-app purchases.
 
 ### Purchases
 
 **How do in-app purchases work?**
-Each premium instrument can be unlocked individually for a one-time purchase of $1.99. There is also a bundle option that unlocks all six instruments at a discounted price. All purchases are non-consumable and support Family Sharing, so everyone in your Apple Family can enjoy them.
+Each instrument can be unlocked on its own with a one-time purchase; the Instrument Store shows each price in your currency. While it costs less than the instruments you don't have yet, the store also offers the Full Orchestra Bundle, which unlocks every instrument, including every new one we add later. All purchases are non-consumable and support Family Sharing, so everyone in your Apple Family can enjoy them.
 
 **Can I try premium instruments before purchasing?**
-Yes! Each locked instrument can be played up to 10 times for free so you can explore before you decide to purchase.
+Yes! Each locked instrument can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left.
 
 **I purchased an instrument but it is still locked.**
-1. Make sure your device is signed in to the Apple ID that made the purchase.
+1. Make sure your device is signed in to the Apple Account that made the purchase.
 2. Close and reopen the app.
-3. Open Settings > App Store and make sure "In-App Purchases" is enabled.
+3. On iPhone or iPad, open Settings > Screen Time > Content & Privacy Restrictions and make sure in-app purchases are allowed.
 4. If the purchase was made on a different family member's device, ensure Family Sharing is active for your Apple Family.
 5. Try tapping "Restore Purchases" in the Instrument Store.
 
@@ -47,21 +49,22 @@ If the issue persists, please contact us at the email below.
 **Mac**
 - Click any instrument button to play a note.
 - Use multiple mouse clicks or trackpad taps for rapid playing.
+- Play with your keyboard: A, S, D, F, J, K, L and ; play the notes (more letters on the drums, guitar, saxophone and pan flute). Keys 1-9, 0, - and = pick an instrument, and the left and right arrows step through them all.
 
 **Apple Vision Pro**
-- Look at a button and tap to play a note.
+- Look at a key and pinch your fingers together to play it.
 - Use the top instrument bar to switch between instruments.
 
 ### General
 
 **Does TuneVision collect any data?**
-No. TuneVision does not collect personal information, does not display ads, and does not include any third-party tracking. Please see our [Privacy Policy](https://github.com/Meshy-SC/TuneVision-Support/blob/main/PRIVACY_POLICY) for details.
+No. TuneVision does not collect personal information, does not display ads, and does not include any third-party tracking. Please see our [Privacy Policy](https://meshy-sc.github.io/TuneVision/privacy/) for details.
 
 **Does it work offline?**
-Yes. All instrument sounds and visuals are included in the app. An internet connection is only needed when making a purchase through the App Store.
+Yes. All instrument sounds and visuals are included in the app. An internet connection is only needed to buy or restore instruments through the App Store.
 
 **Which devices are supported?**
-TuneVision runs on iPhone (iOS 17+), iPad (iPadOS 17+), Mac (macOS 14+), and Apple Vision Pro (visionOS 1+).
+TuneVision runs on iPhone (iOS 26 or later), iPad (iPadOS 26 or later), Mac (macOS 26 or later) and Apple Vision Pro (visionOS 26 or later). iPhone plays in landscape; iPad plays in any orientation.
 
 ### Troubleshooting
 
@@ -79,7 +82,7 @@ If you need further assistance or have feedback, we would love to hear from you.
 
 When contacting support, please include:
 
-- The device and platform you are using (e.g., iPhone / iOS 18, Mac / macOS 15, Apple Vision Pro / visionOS 2)
+- The device and platform you are using (e.g., iPhone / iOS 26, Mac / macOS 26, Apple Vision Pro / visionOS 26)
 - A description of the issue
 - Screenshots, if applicable
 

@@ -1,14 +1,16 @@
 # TuneVision Privacy Policy — Android (phones, tablets and Android XR)
 
+> This page has moved: https://meshy-sc.github.io/TuneVision/android-xr/privacy/
+
 - **App:** TuneVision (TuneVision: Musical Playground on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 14, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
 ## Summary
 
-TuneVision has no accounts, no servers, no advertising and no analytics. Your stickers and your free tries stay on your device. We cannot see them.
+TuneVision has no accounts, no servers, no advertising and no analytics. Your stickers and your free tries stay on your device (and in your Android backup, if it is on). We cannot see them.
 
 TuneVision is free to download and sells instruments through Google Play. Google Play handles the payment; the app only learns which instruments you own, on your device, so that it can unlock them.
 
@@ -30,7 +32,7 @@ This policy covers TuneVision from Google Play on Android phones, tablets and An
 
 ### 2.1 Your TuneVision purchases (Google Play)
 
-Piano, Xylophone and Drums are free. Each of the other nine instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck and Cow Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
+Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
 
 What happens:
 

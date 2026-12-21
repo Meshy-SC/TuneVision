@@ -1,5 +1,7 @@
 # TuneVision Support (Meta Quest)
 
+> This page has moved: https://meshy-sc.github.io/TuneVision/meta-quest/support/
+
 **Welcome to TuneVision Support.** We are here to help you get the most out of your musical playground on Meta Quest.
 
 ## Supported Devices
@@ -27,7 +29,7 @@ Yes. Drag a corner of the window to resize it, or use the window's bar to move i
 ### Instruments
 
 **Which instruments are there?**
-Twelve: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck and Cow Pianos. Each key on the piano, xylophone, flute, harp and saxophone has a Note Buddy that sings its note, and the same buddy always sings the same note.
+Fifteen: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos. On every animal piano, tap the animal's face to hear its own call. Each key on the piano, xylophone, flute, harp and saxophone has a Note Buddy that sings its note, and the same buddy always sings the same note.
 
 **Why did the buddies close their eyes?**
 After 30 seconds without a note, the band dozes off. Play any key to wake them up.
@@ -38,10 +40,10 @@ After 30 seconds without a note, the band dozes off. Play any key to wake them u
 TuneVision is free to download. Piano, Xylophone and Drums are free, with no limits, no timers and no ads.
 
 **What are the free tries?**
-Each of the other nine instruments can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left; a padlock means they are used up.
+Each of the other twelve instruments can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left; a padlock means they are used up.
 
 **How do I unlock an instrument?**
-When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase, or the Full Orchestra Bundle unlocks every instrument, including every new instrument we add in future updates. Purchases go through the Meta Horizon Store's own checkout. If your Meta account is managed by a parent, Meta asks the parent to approve the purchase.
+When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase. While it costs less than the instruments you don't have yet, the store also offers the Full Orchestra Bundle, which unlocks every instrument, including every new instrument we add in future updates. Purchases go through the Meta Horizon Store's own checkout. If your Meta account is managed by a parent, Meta asks the parent to approve the purchase.
 
 **My purchase is missing.**
 Make sure the headset is online and signed in to the account that made the purchase, then restart TuneVision: it asks the Meta Horizon Store for your purchases each time it starts. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
@@ -61,12 +63,12 @@ Open the sticker book from the first button in the instrument bar. Stickers are 
 ### Settings
 
 **Where are the settings?**
-The last button in the instrument bar. There you can send us feedback, open this page and the privacy policy, and see the app's version and credits.
+The last button in the instrument bar. There you can open the Instrument Store (with Restore Purchases), send us feedback, open this page and the privacy policy, and see the app's version and credits.
 
 ### Data and Privacy
 
 **What data does TuneVision collect?**
-Very little, and we never see it. Your stickers and free tries are stored on the headset only. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which instruments you own, and the app receives only that list. As Meta requires for apps used by players under 13, the app also asks Meta for your account's age group, and keeps nothing of the answer. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_MH.md).
+Very little, and we never see it. Your stickers and free tries are stored on the headset, and in Meta's cloud backup if you have it turned on. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which instruments you own, and the app receives only that list. As Meta requires for apps used by players under 13, the app also asks Meta for your account's age group, and keeps nothing of the answer. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/TuneVision/meta-quest/privacy/).
 
 ### Troubleshooting
 

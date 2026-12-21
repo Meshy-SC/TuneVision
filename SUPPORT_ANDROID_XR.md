@@ -1,19 +1,21 @@
 # TuneVision Support (Android)
 
+> This page has moved: https://meshy-sc.github.io/TuneVision/android-xr/support/
+
 **Welcome to TuneVision Support.** We are here to help you get the most out of your musical playground on Android phones, tablets and Android XR.
 
 ## Supported Devices
 
 Android phones and tablets running Android 10 or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
-On a phone or tablet, TuneVision fills the screen in landscape; turn the device either way up. On a headset, TuneVision opens in a window, beside your other apps. You can also show it larger, on its own, in Full Space (see Settings below). Play standing or seated.
+On a phone or tablet, TuneVision fills the screen. A phone plays in landscape (turn it either way up); a tablet plays in any orientation. On a headset, TuneVision opens in a window, beside your other apps. You can also show it larger, on its own, in Full Space (see Settings below). Play standing or seated.
 
 ## Frequently Asked Questions
 
 ### Getting Started
 
 **How do I play?**
-Look at a key and pinch, or point at it with your hand and pinch. Keep pinching and slide across the keys to run up and down the scale. Every key plays the note written on it, from DO to DO.
+On a phone or tablet, tap a key; use several fingers for chords. On a headset, look at a key and pinch, or point at it with your hand and pinch. Keep your finger down, or keep pinching, and slide across the keys to run up and down the scale. Every key plays the note written on it, from DO to DO.
 
 **How do I change instrument?**
 Pick one in the instrument bar along the top of the window. When there are more instruments than the window is wide, slide the bar sideways. A velvet curtain closes and opens on the new instrument.
@@ -24,7 +26,7 @@ Yes. Drag a corner of the window to resize it, or move it by its bar, as with an
 ### Instruments
 
 **Which instruments are there?**
-Twelve: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck and Cow Pianos. Each key on the piano, xylophone, flute, harp and saxophone has a Note Buddy that sings its note, and the same buddy always sings the same note.
+Fifteen: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos. On every animal piano, tap the animal's face to hear its own call. Each key on the piano, xylophone, flute, harp and saxophone has a Note Buddy that sings its note, and the same buddy always sings the same note.
 
 **Why did the buddies close their eyes?**
 After 30 seconds without a note, the band dozes off. Play any key to wake them up.
@@ -35,10 +37,10 @@ After 30 seconds without a note, the band dozes off. Play any key to wake them u
 TuneVision is free to download. Piano, Xylophone and Drums are free, with no limits, no timers and no ads.
 
 **What are the free tries?**
-Each of the other nine instruments can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left; a padlock means they are used up.
+Each of the other twelve instruments can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left; a padlock means they are used up.
 
 **How do I unlock an instrument?**
-When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase, or the Full Orchestra Bundle unlocks every instrument, including every new instrument we add in future updates. Purchases go through Google Play's own purchase screen, with Google's parental controls.
+When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase. While it costs less than the instruments you don't have yet, the store also offers the Full Orchestra Bundle, which unlocks every instrument, including every new instrument we add in future updates. Purchases go through Google Play's own purchase screen, with Google's parental controls.
 
 **My purchase is missing.**
 Make sure the phone, tablet or headset is online and signed in to the Google account that made the purchase, then reopen TuneVision: it asks Google Play for your purchases each time it opens. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
@@ -58,12 +60,12 @@ Open the sticker book from the first button in the instrument bar. Stickers are 
 ### Settings
 
 **Where are the settings?**
-The last button in the instrument bar. There you can send us feedback, switch between a window and Full Space (on a headset), open this page and the privacy policy, and see the app's version and credits.
+The last button in the instrument bar. There you can open the Instrument Store (with Restore Purchases), send us feedback, switch between a window and Full Space (on a headset), open this page and the privacy policy, and see the app's version and credits.
 
 ### Data and Privacy
 
 **What data does TuneVision collect?**
-None that we can see. Your stickers and free tries are stored on the device only. Purchases go through Google Play, and the app receives only the list of instruments you own. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_ANDROID_XR.md).
+None that we can see. Your stickers and free tries are stored on the device, and in your Android backup if it is on. Purchases go through Google Play, and the app receives only the list of instruments you own. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/TuneVision/android-xr/privacy/).
 
 ### Troubleshooting
 

@@ -1,8 +1,10 @@
 # TuneVision Privacy Policy — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/TuneVision/meta-quest/privacy/
+
 - **App:** TuneVision: Musical Playground (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 17, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -40,7 +42,7 @@ This policy covers TuneVision on Meta Quest headsets running Meta Horizon OS (Me
 
 ### 2.2 Your TuneVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
-Piano, Xylophone and Drums are free. Each of the other nine instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck and Cow Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
+Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
 
 What happens:
 
@@ -65,7 +67,7 @@ TuneVision runs in a window (a 2D panel). Meta Horizon OS turns your controller'
 
 ### 2.6 Emails you send us
 
-If you email us for support, through **Settings → Send Feedback** or otherwise, or to request deletion, we receive your email address, your message, and anything you include. The feedback email's subject line contains the app's version, the headset model and its Meta Horizon OS version, to help us answer. We use your email only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
+If you email us for support, through **Settings → Send Feedback** or otherwise, or to request deletion, we receive your email address, your message, and anything you include. The feedback email's subject line contains the app's version, the headset model and the Android version that Meta Horizon OS reports, to help us answer. We use your email only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
 ---
 
@@ -158,7 +160,7 @@ The game itself plays offline. The app uses the network only through Meta Horizo
 
 - **Internet (`INTERNET`):** used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the age group and the ownership check.
 
-This is the only permission TuneVision requests. It never uses the microphone.
+This is the only system permission TuneVision requests. It never uses the microphone.
 
 ---
 

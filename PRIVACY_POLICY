@@ -1,6 +1,8 @@
 # Privacy Policy for TuneVision
 
-**Last Updated:** March 29, 2026
+> This page has moved: https://meshy-sc.github.io/TuneVision/privacy/
+
+**Last Updated:** December 21, 2026
 
 ## Overview
 
@@ -16,7 +18,7 @@ TuneVision does **not** collect, store, or transmit any user data to our servers
 - Location data
 - Usage analytics or tracking
 - Advertising identifiers
-- Any data whatsoever
+- Any data, except an email you choose to send us (see below)
 
 ## Data Storage
 
@@ -26,16 +28,17 @@ All your data remains entirely under your control:
 
 The App stores a small amount of non-personal data locally on your device:
 
-- **Trial play counts** — the number of times each locked instrument has been previewed, so the App can show how many free trials remain.
+- **Free tries** — how many of the 10 free tries you have used on each instrument you don't own.
+- **Sticker book** — the stickers you have earned and which of them are new, how many times you have played each note (up to 10, the number a sticker needs), which instruments you have played, and the dates (day, month, year) of up to 14 days on which you played, for the "come back another day" sticker.
 - **Purchase records** — managed entirely by Apple through StoreKit. No payment or billing information is accessible to the App.
 
-This data never leaves your device and is not transmitted to any server.
+This data is never sent to us. It stays on your device, and in your device's iCloud or computer backup if you have one turned on.
 
 ## Third-Party Services
 
 TuneVision does **not** integrate any third-party SDKs, analytics, advertising frameworks, or tracking services. The App uses only Apple first-party frameworks.
 
-The only network communication is with the Apple App Store for in-app purchase verification, which is handled entirely by Apple's StoreKit framework.
+The App itself opens no network connection. Apple's StoreKit framework contacts the App Store to show instrument prices, make purchases and restore them.
 
 For more information, please refer to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
@@ -54,11 +57,15 @@ We do **not**:
 
 ## Children's Privacy
 
-TuneVision does not collect personal information from anyone, including children under 13. It is suitable for all ages and complies with COPPA and similar regulations worldwide.
+TuneVision does not collect personal information from anyone, including children under 13. It is rated 4+ on the App Store.
+
+## Emails You Send Us
+
+If you email us, through Settings → Send Feedback or otherwise, we receive your email address, your message and anything you include. The Send Feedback email's subject line contains the app's version, your device model and its OS version, to help us answer. We use your email only to answer you, and we delete it when you ask.
 
 ## Your Rights
 
-Since we do not collect any personal data, there is no personal information to access, correct, or delete. You can:
+The App collects no personal data. If you have emailed us, you can ask us at davinci.dalhi@gmail.com to see, correct or delete your emails. You can also:
 
 - **Delete your data** by removing the app (local data)
 

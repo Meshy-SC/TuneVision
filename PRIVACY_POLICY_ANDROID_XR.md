@@ -4,13 +4,13 @@
 
 - **App:** TuneVision (TuneVision: Musical Playground on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 21, 2026
+- **Last updated:** December 23, 2026
 
 ---
 
 ## Summary
 
-TuneVision has no accounts, no servers, no advertising and no analytics. Your stickers and your free tries stay on your device (and in your Android backup, if it is on). We cannot see them.
+TuneVision has no accounts, no servers, no advertising and no analytics. Your free tries and what the app notes for its review prompt stay on your device (and in your Android backup, if it is on). We cannot see them.
 
 TuneVision is free to download and sells instruments through Google Play. Google Play handles the payment; the app only learns which instruments you own, on your device, so that it can unlock them.
 
@@ -46,11 +46,21 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 On a phone or tablet, the app receives only where on its screen you touch, to play the key there, and saves nothing about your touches. It never uses the camera, the microphone or your location.
 
-On Android XR, TuneVision runs in a window, beside your other apps or on its own in Full Space. Android XR turns your pinches and taps into touches on that window, and the app receives only where on its window you touch, to play the key there. It never receives camera images, information about your room, the shape of your hands, where your eyes look or where your head is, and it saves nothing about your touches.
+On an Android XR headset, TuneVision places its instruments in the room in front of you (Full Space). Android XR tells the app only which key, button or handle you point at, touch or pinch, where on it, and how your hand moves while you hold it, so that the key plays or the instrument follows. The app uses this at once and saves nothing about it. It never receives camera images, information about your room, the shape of your hands, where your eyes look or where your head is.
 
 ### 2.3 Emails you send us
 
 If you email us for support, through **Settings → Send Feedback** or otherwise, or to request deletion, we receive your email address, your message, and anything you include. The feedback email's subject line contains the app's version, the device model and its Android version, to help us answer. We use your email only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
+
+### 2.4 Your age range (Google Play)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts, the app asks Google Play whether such a law applies to you. Where none does, the app asks nothing more.
+
+- **What the app receives:** where a law applies, the app asks Google Play for your age range. Depending on your Google Play settings, Google may first ask you whether to share it. The app receives a range (such as 0 to 12, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the app never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the app's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Google handles your age information under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ---
 
@@ -59,8 +69,13 @@ If you email us for support, through **Settings → Send Feedback** or otherwise
 To keep your game going, the app saves the following in its private storage on your device. **It is not sent to us, and we cannot see it.**
 
 - How many of the 10 free tries you have used on each instrument you don't own
-- Your sticker book: the stickers you have earned and which of them are new, how many times you have played each note (up to 10, the number a sticker needs), which instruments you have played, and the dates (day, month, year) of up to 14 days on which you played, for the "come back another day" sticker
+- Which animal hopped along the pan flute last, so that the next visit brings another one
+- For the review prompt, to choose a good moment: which instruments you have played, the dates (day, month, year) of up to 14 days on which you played, and which version of the app last asked for a review and on which day
 - The instruments your Google account owns: a copy of Google Play's answer, so your instruments also open offline
+
+Versions before 2026.0.11 open in a window on a headset, and also store the stickers you earned. They have no review prompt and do not ask for an age range (section 2.4).
+
+**Review prompt.** Once you have played TuneVision on several days, the app may ask Google Play to show its own review prompt, at a quiet moment. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
 
 **Android backup.** If backup is turned on for your Google account, Android may include this data in the backup Google keeps for you, so that it can be restored on another device. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -94,8 +109,9 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Where you touch the screen or window | Not kept: used on the spot to play the key. |
+| Where you touch the screen, or point and pinch in the room | Not kept: used on the spot to play the key. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. The record of days played keeps the last 14 only. |
+| Your age range | Not kept: in the app's memory until it closes (section 2.4). |
 | Emails you send us | While we handle your request (section 2.3). |
 
 ---
@@ -106,7 +122,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 
 ### Data on your device
 
-You can delete it yourself, immediately: **uninstalling TuneVision**, or clearing its storage in the device's settings, permanently deletes your stickers, your free-try counts and the copy of your purchases from your device. Purchases stay on your Google account: if you install the app again, they come back the next time it opens online.
+You can delete it yourself, immediately: **uninstalling TuneVision**, or clearing its storage in the device's settings, permanently deletes your free-try counts, the last pan flute animal, the review prompt's notes and the copy of your purchases from your device. Purchases stay on your Google account: if you install the app again, they come back the next time it opens online.
 
 ### Data held by Google
 
@@ -142,7 +158,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and the Google Play Billing library, for purchases: names and prices, Google Play's purchase screen, the list of your purchases, and confirming each purchase (section 2.1).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and its libraries, for purchases: names and prices, Google Play's purchase screen, the list of your purchases, and confirming each purchase (section 2.1); and for Google Play's own review prompt (section 3). When it starts, it also asks Google Play whether an age law applies to you (section 2.4).
 
 ---
 
@@ -163,7 +179,7 @@ TuneVision contains **no advertising, no analytics and no tracking code**. We do
 
 ## 12. Children
 
-TuneVision never asks for personal details, has no chat, accounts or sharing, and handles the same limited data (section 2) for every player, whatever their age. We do not knowingly collect personal information from anyone, children included. Purchases follow the rules of the Google account in use, including Google's parental controls and purchase approvals. A parent or guardian can request deletion of a child's data as described in section 7.
+TuneVision never asks for personal details, has no chat, accounts or sharing, and handles the same limited data (section 2) for every player, whatever their age, with one exception: where Google Play tells the app that a player is under 13, the review prompt is off (section 2.4). We do not knowingly collect personal information from anyone, children included. Purchases follow the rules of the Google account in use, including Google's parental controls and purchase approvals. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 

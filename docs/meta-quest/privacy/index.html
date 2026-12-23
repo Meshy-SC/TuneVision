@@ -25,7 +25,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <ul>
 <li><strong>App:</strong> TuneVision: Musical Playground (on the Meta Horizon Store)</li>
 <li><strong>Publisher:</strong> Meshy (Ahmed Dalhi)</li>
-<li><strong>Last updated:</strong> December 21, 2026</li>
+<li><strong>Last updated:</strong> December 23, 2026</li>
 </ul>
 <hr>
 <h2>Summary</h2>
@@ -35,7 +35,8 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>your <strong>TuneVision in-app purchase data</strong>: which instruments your Meta account owns (Meta's "In-app purchases and/or downloadable content" feature)</li>
 <li>your Meta account's <strong>age group</strong> (Meta's "User age group" feature)</li>
 </ul>
-<p>TuneVision uses this data only to show you the instrument prices, let you buy instruments, unlock what you bought and restore it, and follow Meta's rules for apps used by younger players. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your stickers and free tries are stored on your headset.</p>
+<p>TuneVision uses this data only to show you the instrument prices, let you buy instruments, unlock what you bought and restore it, follow Meta's rules for apps used by younger players, and ask for a review from teen and adult accounts only. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your free tries and what the app notes for its review prompt are stored on your headset.</p>
+<p>TuneVision plays in your own room and can be played with your bare hands. For that it uses where your fingertips, controllers and head are, on the headset, at that moment only. It never saves this and never sends it anywhere (section 2.5).</p>
 <p>Any user can ask us to delete their data at any time, free of charge. Section 7 explains how.</p>
 <hr>
 <h2>1. Who We Are</h2>
@@ -47,8 +48,8 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <h3>2.1 Your Meta user ID (Meta "User ID" feature)</h3>
 <ul>
 <li><strong>What it is:</strong> the number Meta uses to identify your Meta account inside TuneVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.</li>
-<li><strong>How it is processed:</strong> TuneVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the names and prices of the instruments, asks which instruments you own, opens Meta's checkout, or asks for your account's age group. Meta uses it to find and record your purchases and to answer for your Meta account.</li>
-<li><strong>What it is used for:</strong> only for in-app purchases, the age group (section 2.3) and the ownership check (section 2.4). It is not used for advertising, profiling or anything else, and it is not shown in the app.</li>
+<li><strong>How it is processed:</strong> TuneVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the names and prices of the instruments, asks which instruments you own, opens Meta's checkout, asks for your account's age group, or asks Meta to show its review prompt. Meta uses it to find and record your purchases and to answer for your Meta account.</li>
+<li><strong>What it is used for:</strong> only for in-app purchases, the age group (section 2.3) and Meta's review prompt (section 2.7). It is not used for advertising, profiling or anything else, and it is not shown in the app.</li>
 </ul>
 <h3>2.2 Your TuneVision purchases (Meta "In-app purchases and/or downloadable content" feature)</h3>
 <p>Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.</p>
@@ -61,38 +62,49 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <h3>2.3 Your account's age group (Meta "User age group" feature)</h3>
 <p>Because TuneVision is listed for players of all ages from 10 up ("Mixed ages"), Meta requires it to ask, once per session, which age group your Meta account belongs to: child (10–12, a parent-managed account), teen, adult, or unknown.</p>
 <ul>
-<li><strong>How it is processed:</strong> TuneVision asks Meta for the age group through the Meta Horizon Platform SDK and uses the answer during that session.</li>
-<li><strong>What it is used for:</strong> only to meet this Meta requirement. TuneVision works exactly the same for every age group: it has no accounts, chat, sharing or other features to restrict, and purchases go through Meta's own checkout, where Meta applies its parental controls.</li>
+<li><strong>How it is processed:</strong> TuneVision asks Meta for the age group through the Meta Horizon Platform SDK and uses the answer during that session. It keeps the answer in memory only: it is never saved on the headset and never sent anywhere.</li>
+<li><strong>What it is used for:</strong> to meet this Meta requirement, and for one thing in the app: Meta's review prompt (section 2.7) is asked for only when the answer is teen or adult. Everything else works the same for every age group: TuneVision has no accounts, chat, sharing or other features to restrict, and purchases go through Meta's own checkout, where Meta applies its parental controls.</li>
 </ul>
 <h3>2.4 Ownership check (entitlement)</h3>
 <p>When the app starts, it asks Meta Horizon OS whether your Meta account is entitled to TuneVision, as the Meta Horizon Store requires. It gets back a yes or no answer, which is used only for this check.</p>
-<h3>2.5 Controllers and hands</h3>
-<p>TuneVision runs in a window (a 2D panel). Meta Horizon OS turns your controller's pointer or your hand into touches on that window, as on a touch screen: the app only receives where on its window you touch, to play the key there. This input is used only while you play.</p>
+<h3>2.5 Controllers, hands and head</h3>
+<p>TuneVision places its instruments in your room. To play them, the app needs to know where you reach.</p>
+<ul>
+<li><strong>Hands (hand tracking):</strong> when you play without controllers, Meta Horizon OS tells the app where your hands and fingertips are, where a hand points and whether it pinches. The app uses this only as input: to play the key or press the button a finger touches or a pinch points at, and to move an instrument you hold.</li>
+<li><strong>Controllers:</strong> the app receives where they are, where they point and which buttons are pressed, for the same purpose.</li>
+<li><strong>Head position:</strong> the app receives where your head is, to put the instruments in front of you, turn them to you and let each note sound from its key.</li>
+</ul>
+<p>This is used at once, frame by frame, on the headset. It is <strong>never saved and never sent</strong> to us, to Meta or to anyone else, and it is not used to recognize you or to learn anything about you. You can turn hand tracking off in your headset's settings and play with the controllers.</p>
+<p><strong>Your room:</strong> you see your room through Meta's passthrough. The headset draws it, and the camera images stay with Meta Horizon OS. The app does not ask for a scan of your room.</p>
 <h3>2.6 Emails you send us</h3>
 <p>If you email us for support, through <strong>Settings → Send Feedback</strong> or otherwise, or to request deletion, we receive your email address, your message, and anything you include. The feedback email's subject line contains the app's version, the headset model and the Android version that Meta Horizon OS reports, to help us answer. We use your email only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.</p>
+<h3>2.7 Review prompt</h3>
+<p>Once you have played TuneVision on several days, the app may ask Meta to show its own review prompt, at a quiet moment and only when Meta says the account is a teen's or an adult's (section 2.3). What you enter there goes straight to Meta and is shown publicly there, under its rules.</p>
 <hr>
 <h2>3. Data Stored on Your Headset</h2>
 <p>To keep your game going, the app stores the following in its private storage on your headset:</p>
 <ul>
 <li>How many of the 10 free tries you have used on each instrument you don't own</li>
-<li>Your sticker book: the stickers you have earned and which of them are new, how many times you have played each note (up to 10, the number a sticker needs), which instruments you have played, and the dates (day, month, year) of up to 14 days on which you played, for the "come back another day" sticker</li>
+<li>Which animal hopped along the pan flute last, so that the next visit brings another one</li>
+<li>For the review prompt, to choose a good moment: which instruments you have played, the dates (day, month, year) of up to 14 days on which you played, which version of the app last asked for a review and on which day, and how long you have played in all, because Meta asks for 10 minutes first</li>
 <li>The add-ons your Meta account owns: a copy of Meta's answer, so your instruments also open offline</li>
 </ul>
-<p><strong>Meta cloud backup.</strong> If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</p>
+<p>Versions before 2026.0.11 play in a window and also store the stickers you earned. They have no review prompt and do not use hand positions (section 2.5).</p>
+<p><strong>Meta cloud backup.</strong> If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</p>
 <hr>
 <h2>4. Crash Reports</h2>
 <p>If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer dashboard then shows us the technical details: the headset model, the Meta Horizon OS and app versions, and where in the code the crash happened. We use them only to fix the problem.</p>
 <hr>
 <h2>5. Where Your Data Is Stored and Who Can Access It</h2>
 <ul>
-<li><strong>Your Meta user ID, your purchases and your account's age group</strong> are stored by <strong>Meta</strong> on Meta's servers, as part of your Meta account, under <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</li>
-<li><strong>Your stickers and free tries</strong> (section 3) are stored on your headset, and in Meta's cloud backup if you have it turned on.</li>
+<li><strong>Your Meta user ID, your purchases and your account's age group</strong> are stored by <strong>Meta</strong> on Meta's servers, as part of your Meta account, under <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</li>
+<li><strong>Your free tries, the last pan flute animal and the review prompt's notes</strong> (section 3) are stored on your headset, and in Meta's cloud backup if you have it turned on.</li>
 <li>TuneVision has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our add-ons and the crash details described in section 4.</li>
 <li>No data processors, service providers or partners other than Meta have access to this data.</li>
 </ul>
 <hr>
 <h2>6. How Long We Keep Data</h2>
-<markdown-accessiblity-table><table role="table">
+<table role="table">
 <thead>
 <tr>
 <th>Data</th>
@@ -113,6 +125,10 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <td>On your Meta account, kept by Meta under Meta's Privacy Policy.</td>
 </tr>
 <tr>
+<td>Hand, controller and head positions (section 2.5)</td>
+<td>Not kept: used at once, in the app's memory only.</td>
+</tr>
+<tr>
 <td>Data on your headset (section 3)</td>
 <td>Until you uninstall the app or clear its data. The record of days played keeps the last 14 only.</td>
 </tr>
@@ -121,15 +137,15 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <td>While we handle your request (section 2.6).</td>
 </tr>
 </tbody>
-</table></markdown-accessiblity-table>
+</table>
 <hr>
 <h2>7. Requesting Data Deletion</h2>
 <p><strong>All users, in every country, can ask us to delete their data at any time. It is free, and you do not have to give a reason.</strong></p>
 <h3>Data on your headset</h3>
-<p>You can delete it yourself, immediately: <strong>uninstalling TuneVision</strong>, or clearing its data in the headset's settings, permanently deletes your stickers, your free-try counts and the copy of your purchases from your headset. If cloud backup is on, turn it off for TuneVision in your headset's settings first, or the backup can restore it when you install the app again. Purchases stay on your Meta account: if you install the app again, they come back the next time it starts online.</p>
+<p>You can delete it yourself, immediately: <strong>uninstalling TuneVision</strong>, or clearing its data in the headset's settings, permanently deletes your free-try counts, the last pan flute animal, the review prompt's notes and the copy of your purchases from your headset. If cloud backup is on, turn it off for TuneVision in your headset's settings first, or the backup can restore it when you install the app again. Purchases stay on your Meta account: if you install the app again, they come back the next time it starts online.</p>
 <h3>Your user ID, purchase data and age group</h3>
 <p>Email <strong><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></strong> with the subject <strong>"Data deletion request"</strong>, from any email address, and tell us which data you want deleted. Within <strong>30 days</strong> we delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.</p>
-<p>Your user ID, purchase records and age group are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</p>
+<p>Your user ID, purchase records and age group are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</p>
 <p>We will not refuse a deletion request. No law requires us to keep any of this data.</p>
 <hr>
 <h2>8. Your Other Rights</h2>
@@ -141,29 +157,34 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>stop or restrict using it</li>
 </ul>
 <p>Email <strong><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></strong>. We answer within 30 days, free of charge.</p>
-<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr" rel="nofollow">cnil.fr</a>). Elsewhere, contact your local authority.</p>
+<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr">cnil.fr</a>). Elsewhere, contact your local authority.</p>
 <p><strong>Legal basis (for users in the EEA and the UK):</strong></p>
 <ul>
 <li>We use your Meta user ID and your purchases to deliver and restore what you bought. This is necessary to perform our contract with you.</li>
-<li>We ask for your account's age group because Meta's rules for apps used by players under 13 require it. This is our legitimate interest in offering the app on the Meta Horizon Store, and it serves younger players' protection.</li>
+<li>We ask for your account's age group because Meta's rules for apps used by players under 13 require it. This is our legitimate interest in offering the app on the Meta Horizon Store, and it serves younger players' protection. The same interest covers using the answer to ask for a review from teen and adult accounts only.</li>
 <li>The ownership check protects the app from unlicensed copies. This is our legitimate interest.</li>
 <li>We use your emails because you asked us something. This is also our legitimate interest.</li>
 </ul>
 <hr>
 <h2>9. Network Activity</h2>
-<p>The game itself plays offline. The app uses the network only through Meta Horizon OS and the Meta Horizon Platform SDK, to reach Meta for the ownership check (section 2.4), the age group (section 2.3) and purchases: names and prices, Meta's checkout and the list of your purchases (sections 2.1 and 2.2).</p>
+<p>The game itself plays offline. The app uses the network only through Meta Horizon OS and the Meta Horizon Platform SDK, to reach Meta for the ownership check (section 2.4), the age group (section 2.3), purchases: names and prices, Meta's checkout and the list of your purchases (sections 2.1 and 2.2), and Meta's review prompt (section 2.7).</p>
 <hr>
 <h2>10. System Permissions</h2>
 <ul>
-<li><strong>Internet (<code class="notranslate">INTERNET</code>):</strong> used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the age group and the ownership check.</li>
+<li>
+<p><strong>Internet (<code>INTERNET</code>):</strong> used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the age group, the ownership check and the review prompt.</p>
+</li>
+<li>
+<p><strong>Hand tracking (<code>com.oculus.permission.HAND_TRACKING</code>, <code>horizonos.permission.HAND_TRACKING</code>):</strong> lets you play with your bare hands (section 2.5). Meta Horizon OS grants it when you install the app. The app also works with controllers only.</p>
+</li>
 </ul>
-<p>This is the only system permission TuneVision requests. It never uses the microphone.</p>
+<p>These are the only system permissions TuneVision requests. It never uses the microphone.</p>
 <hr>
 <h2>11. Third Parties, Advertising and Sharing</h2>
 <p>TuneVision contains <strong>no advertising, analytics or tracking code</strong>. Your data is never sold, rented or shared for advertising. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2.</p>
 <hr>
 <h2>12. Children</h2>
-<p>TuneVision is for everyone aged 10 and up, the minimum age for a Meta account; players aged 10 to 12 use accounts their parents manage. TuneVision processes the same limited data (section 2) for every player, whatever their age: the Meta user ID, the purchases and the account's age group, through Meta's own platform SDK. It has no chat, accounts or sharing, and asks no one for personal details. Purchases by parent-managed accounts need the parent's approval in Meta's checkout. A parent or guardian can request deletion of a child's data as described in section 7.</p>
+<p>TuneVision is for everyone aged 10 and up, the minimum age for a Meta account; players aged 10 to 12 use accounts their parents manage. TuneVision processes the same limited data (section 2) for every player, whatever their age: the Meta user ID, the purchases and the account's age group, through Meta's own platform SDK. It has no chat, accounts or sharing, and asks no one for personal details. The app asks for a review from teen and adult accounts only. Purchases by parent-managed accounts need the parent's approval in Meta's checkout. A parent or guardian can request deletion of a child's data as described in section 7.</p>
 <hr>
 <h2>13. Security</h2>
 <p>The data on your headset is kept in the app's private storage, which other apps cannot read. Your user ID, purchase data and age group are processed through Meta's own platform SDK and stored by Meta.</p>

@@ -18,7 +18,13 @@ TuneVision is available on the following Apple platforms:
 ### Getting Started
 
 **How do I play?**
-Tap any instrument button on the screen to produce a note. Each instrument has its own unique layout and sound. Multi-touch is supported, so you can play chords and drum fills with multiple fingers at once.
+On iPhone and iPad, tap a key; use several fingers for chords and drum fills. On Mac, click a key or use the keyboard. On Apple Vision Pro, look at a key and pinch, or reach out and touch it.
+
+**How do I change instrument?**
+Pick its picture in the instrument bar. On iPhone, iPad and Mac the bar is along the top; slide it sideways when there are more instruments than fit. On Apple Vision Pro it is under the instrument.
+
+**Who are the faces?**
+Most instruments and many keys have a face. They blink, sing along, look at your finger and doze off after 30 seconds without a note; the next note wakes them up. Touch an instrument beside its keys and it giggles. Tap an animal piano's face to hear its call. Another little animal hops along the pan flute each time you open it: tap it to call the next one.
 
 **Which instruments are free?**
 Piano, Xylophone, and Drums are completely free to play with no limits. Twelve more instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be unlocked through in-app purchases.
@@ -43,17 +49,20 @@ If the issue persists, please contact us at the email below.
 ### Controls
 
 **iPhone & iPad**
-- Tap any instrument button to play a note.
-- Use multiple fingers for chords or drum fills.
+- Tap a key to play its note. Slide along the keys to play one after the other.
+- Use several fingers for chords or drum fills.
+- iPhone Duo: closed or open, in any pose. Open like a book, the bar shows every instrument at once, half on each side of the fold. Folded like a laptop, the instrument lies on the lower half.
 
 **Mac**
-- Click any instrument button to play a note.
-- Use multiple mouse clicks or trackpad taps for rapid playing.
+- Click a key to play its note.
 - Play with your keyboard: A, S, D, F, J, K, L and ; play the notes (more letters on the drums, guitar, saxophone and pan flute). Keys 1-9, 0, - and = pick an instrument, and the left and right arrows step through them all.
 
 **Apple Vision Pro**
-- Look at a key and pinch your fingers together to play it.
-- Use the top instrument bar to switch between instruments.
+- The instruments stand in your room, with no window around them. Look at a key and pinch, or touch it with your finger. Each note comes from its own key.
+- The bar under the instrument has all 15 instruments. Tap one to change to it.
+- **Add:** tap Add, then an instrument, to put it beside the others and play them together. Each instrument can be out once.
+- Move an instrument, or put it away, with the system's window bar below it.
+- Versions before 26.0.11 open in a window, with the instrument bar along the top.
 
 ### General
 

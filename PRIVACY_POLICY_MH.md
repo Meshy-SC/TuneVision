@@ -4,7 +4,7 @@
 
 - **App:** TuneVision: Musical Playground (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 23, 2026
+- **Last updated:** December 24, 2026
 
 ---
 
@@ -39,8 +39,8 @@ This policy covers TuneVision on Meta Quest headsets running Meta Horizon OS (Me
 ### 2.1 Your Meta user ID (Meta "User ID" feature)
 
 - **What it is:** the number Meta uses to identify your Meta account inside TuneVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
-- **How it is processed:** TuneVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the names and prices of the instruments, asks which instruments you own, opens Meta's checkout, asks for your account's age group, or asks Meta to show its review prompt. Meta uses it to find and record your purchases and to answer for your Meta account.
-- **What it is used for:** only for in-app purchases, the age group (section 2.3) and Meta's review prompt (section 2.7). It is not used for advertising, profiling or anything else, and it is not shown in the app.
+- **How it is processed:** TuneVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the names and prices of the instruments, asks which instruments you own, opens Meta's checkout, or asks for your account's age group. Meta uses it to find and record your purchases and to answer for your Meta account.
+- **What it is used for:** only for in-app purchases (section 2.2) and the age group (section 2.3). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
 ### 2.2 Your TuneVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 

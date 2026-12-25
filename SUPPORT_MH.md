@@ -11,20 +11,23 @@
 - **Meta Quest 3**
 - **Meta Quest 3S**
 
-TuneVision plays in a window, beside your other apps, in your room or in a Meta Horizon environment. Play standing or seated, with Touch controllers or with your hands.
+TuneVision puts its instruments in your own room, which you see around you (passthrough). Play standing or seated, with Touch controllers or with your bare hands.
 
 ## Frequently Asked Questions
 
 ### Getting Started
 
 **How do I play?**
-Point at a key and pull the trigger (controllers), or pinch (hands). Keep holding and slide across the keys to run up and down the scale. Every key plays the note written on it, from DO to DO.
+Tap the keys with your fingers, or with the controllers themselves. Keys out of reach: point and pull the trigger, or point and pinch; keep holding and slide across the keys to run up and down the scale. Every key plays the note written on it, from DO to DO.
 
 **How do I change instrument?**
-Pick one in the instrument bar along the top of the window. When there are more instruments than the window is wide, slide the bar sideways. A velvet curtain closes and opens on the new instrument.
+Tap its picture in the bar under the instrument.
 
-**Can I make the window bigger?**
-Yes. Drag a corner of the window to resize it, or use the window's bar to move it, as with any app on your headset. TuneVision fills the window at any size.
+**Can I play several instruments at once?**
+Yes. Tap **Add** in the bar, then an instrument: it comes beside the others. All 15 can be out, each once. The **✕** beside the handle puts one away.
+
+**How do I move an instrument?**
+Hold the handle under its bar with the trigger or a pinch, or hold the grip button anywhere on the instrument. The bar belongs to the instrument you chose last; tap another one's picture to bring the bar there.
 
 ### Instruments
 
@@ -33,6 +36,9 @@ Fifteen: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and
 
 **Why did the buddies close their eyes?**
 After 30 seconds without a note, the band dozes off. Play any key to wake them up.
+
+**What else can I touch?**
+Touch an animal's face to hear its call. Another little animal hops along the pan flute each time you open it: touch it to call the next one.
 
 ### Free Instruments and Purchases
 
@@ -48,18 +54,6 @@ When you pick an instrument whose free tries are used up, the Instrument Store o
 **My purchase is missing.**
 Make sure the headset is online and signed in to the account that made the purchase, then restart TuneVision: it asks the Meta Horizon Store for your purchases each time it starts. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
 
-### Stickers
-
-**How do I earn stickers?**
-Just by playing. There are 12:
-- Play a Note Buddy's note 10 times, on any instrument, to earn that buddy's sticker (8 buddies, from Dottie on DO to Duke on the high DO).
-- Play 3 different instruments to earn Sunny the Explorer.
-- Play the Pan Flute to earn Teddy.
-- Play lots of notes really fast to set off a party and earn Party Star.
-- Come back and play on another day to earn Moonbeam.
-
-Open the sticker book from the first button in the instrument bar. Stickers are free: nothing in the sticker book is for sale.
-
 ### Settings
 
 **Where are the settings?**
@@ -68,15 +62,18 @@ The last button in the instrument bar. There you can open the Instrument Store (
 ### Data and Privacy
 
 **What data does TuneVision collect?**
-Very little, and we never see it. Your stickers and free tries are stored on the headset, and in Meta's cloud backup if you have it turned on. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which instruments you own, and the app receives only that list. As Meta requires for apps used by players under 13, the app also asks Meta for your account's age group, and keeps nothing of the answer. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/TuneVision/meta-quest/privacy/).
+Very little, and we never see it. Your free tries and what the app notes for its review prompt are stored on the headset, and in Meta's cloud backup if you have it turned on. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which instruments you own, and the app receives only that list. As Meta requires for apps used by players under 13, the app also asks Meta for your account's age group. It uses the answer only to ask for a review from teen and adult accounts, and never saves it. Where your hands, controllers and head are is used only at that moment, to play the keys, and never saved or sent. TuneVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/TuneVision/meta-quest/privacy/).
 
 ### Troubleshooting
 
 **There is no sound.**
 Check the headset's volume. TuneVision plays alongside other apps' sound.
 
-**Nothing happens when I point at a key.**
-Make sure the TuneVision window is the one you are pointing at, and pull the trigger fully or pinch firmly. If you play with your hands, check that hand tracking is turned on in the headset's settings.
+**Nothing happens when I touch or point at a key.**
+Pull the trigger fully or pinch firmly. If you play with your hands, check that hand tracking is turned on in the headset's settings, and that the room is bright enough.
+
+**The instrument is too far away, too high or too low.**
+Move it by its handle. When you leave and come back, it stands in front of you again unless you moved it.
 
 **The App is crashing or not responding.**
 1. Close the App and reopen it.

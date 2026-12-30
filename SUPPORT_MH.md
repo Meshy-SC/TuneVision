@@ -38,7 +38,7 @@ Fifteen: Piano, Xylophone, Drums, Flute, Guitar, Saxophone, Harp, Pan Flute, and
 After 30 seconds without a note, the band dozes off. Play any key to wake them up.
 
 **What else can I touch?**
-Touch an animal's face to hear its call. Another little animal hops along the pan flute each time you open it: touch it to call the next one.
+Touch an animal's face to hear its call. Another little animal hops along the pan flute each time you open it. Touch it: it answers in its own voice and calls the next one.
 
 ### Free Instruments and Purchases
 
@@ -49,15 +49,15 @@ TuneVision is free to download. Piano, Xylophone and Drums are free, with no lim
 Each of the other twelve instruments can be opened 10 times for free. The number on its icon in the instrument bar shows the tries left; a padlock means they are used up.
 
 **How do I unlock an instrument?**
-When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase. While it costs less than the instruments you don't have yet, the store also offers the Full Orchestra Bundle, which unlocks every instrument, including every new instrument we add in future updates. Purchases go through the Meta Horizon Store's own checkout. If your Meta account is managed by a parent, Meta asks the parent to approve the purchase.
+When you pick an instrument whose free tries are used up, the Instrument Store opens. Each instrument is a one-time purchase. While it costs less than the instruments you don't have yet, the store also offers the Full Orchestra Bundle, which unlocks every instrument in one purchase. Purchases go through the Meta Horizon Store's own checkout. If your Meta account is managed by a parent, Meta asks the parent to approve the purchase.
 
 **My purchase is missing.**
-Make sure the headset is online and signed in to the account that made the purchase, then restart TuneVision: it asks the Meta Horizon Store for your purchases each time it starts. In the Instrument Store, **Restore Purchases** asks again. If it is still missing, contact us (see below).
+Make sure the headset is online and signed in to the account that made the purchase, then restart TuneVision: it asks the Meta Horizon Store for your purchases each time it starts. **Restore Purchases**, in Settings and in the Instrument Store, asks again and says what it found. If it is still missing, contact us (see below).
 
 ### Settings
 
 **Where are the settings?**
-The last button in the instrument bar. There you can open the Instrument Store (with Restore Purchases), send us feedback, open this page and the privacy policy, and see the app's version and credits.
+The last button in the instrument bar. There you can switch Sound Effects (buttons and pages; the instruments always play), open the Instrument Store, restore purchases, send us feedback, open this page and the privacy policy, and see the app's version and credits.
 
 ### Data and Privacy
 
@@ -80,6 +80,9 @@ Move it by its handle. When you leave and come back, it stands in front of you a
 2. Make sure your headset is running the latest Horizon OS version.
 3. Update TuneVision to the latest version from the Meta Horizon Store.
 4. If the issue persists, contact us (see below).
+
+**Something on this page is missing in my app.**
+This page describes version 2026.0.12. Update TuneVision in the Meta Horizon Store if an update is offered. Before 2026.0.12 there is no Sound Effects switch, the pan flute's animal has no voice of its own, and Restore Purchases is only in the Instrument Store.
 
 ## Contact Us
 

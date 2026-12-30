@@ -4,7 +4,7 @@
 
 - **App:** TuneVision: Musical Playground (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 24, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
@@ -44,12 +44,12 @@ This policy covers TuneVision on Meta Quest headsets running Meta Horizon OS (Me
 
 ### 2.2 Your TuneVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
-Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
+Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument.
 
 What happens:
 
 - **What is collected:** the names and prices of these add-ons in your language and currency, and the list of add-ons your Meta account owns.
-- **How it is used:** to open the instruments you own, and to restore your purchases after a reinstall or on another headset: the app asks Meta each time it starts while online, and **Restore Purchases** in the Instrument Store asks again.
+- **How it is used:** to open the instruments you own, and to restore your purchases after a reinstall or on another headset: the app asks Meta each time it starts while online, and **Restore Purchases** in the Instrument Store (from version 2026.0.12 in Settings too) asks again.
 - **Payment** happens entirely in Meta's own checkout, run by Meta. Your payment details, name, email address and billing address stay with Meta. If your Meta account is managed by a parent, Meta asks the parent to approve the purchase.
 
 ### 2.3 Your account's age group (Meta "User age group" feature)
@@ -91,6 +91,7 @@ To keep your game going, the app stores the following in its private storage on 
 
 - How many of the 10 free tries you have used on each instrument you don't own
 - Which animal hopped along the pan flute last, so that the next visit brings another one
+- Your setting for Sound Effects (from version 2026.0.12)
 - For the review prompt, to choose a good moment: which instruments you have played, the dates (day, month, year) of up to 14 days on which you played, which version of the app last asked for a review and on which day, and how long you have played in all, because Meta asks for 10 minutes first
 - The add-ons your Meta account owns: a copy of Meta's answer, so your instruments also open offline
 

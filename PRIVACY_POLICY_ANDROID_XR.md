@@ -32,7 +32,7 @@ This policy covers TuneVision from Google Play on Android phones, tablets and An
 
 ### 2.1 Your TuneVision purchases (Google Play)
 
-Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument, including instruments added in later updates.
+Piano, Xylophone and Drums are free. Each of the other twelve instruments (Flute, Guitar, Saxophone, Harp, Pan Flute, and the Cat, Wolf, Duck, Cow, Dog, Elephant and Frog Pianos) can be tried 10 times for free, then bought once. The Full Orchestra Bundle unlocks every instrument.
 
 What happens:
 

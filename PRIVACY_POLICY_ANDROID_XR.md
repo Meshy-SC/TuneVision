@@ -4,7 +4,7 @@
 
 - **App:** TuneVision (TuneVision: Musical Playground on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 23, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
@@ -70,6 +70,7 @@ To keep your game going, the app saves the following in its private storage on y
 
 - How many of the 10 free tries you have used on each instrument you don't own
 - Which animal hopped along the pan flute last, so that the next visit brings another one
+- Your settings: whether Sound Effects and Haptics are on (from version 2026.0.12)
 - For the review prompt, to choose a good moment: which instruments you have played, the dates (day, month, year) of up to 14 days on which you played, and which version of the app last asked for a review and on which day
 - The instruments your Google account owns: a copy of Google Play's answer, so your instruments also open offline
 
@@ -165,6 +166,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 ## 10. System Permissions
 
 - **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing library, to reach Google Play for purchases.
+- **Vibration (`VIBRATE`, from version 2026.0.12):** lets you feel the keys and buttons on a phone or tablet that can vibrate. Settings › Haptics turns it off.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
 TuneVision does not request access to the camera, microphone, location, contacts, your room, your head position, eye tracking, hand tracking, files outside its own storage, or any advertising identifier.

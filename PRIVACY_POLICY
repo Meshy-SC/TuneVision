@@ -2,7 +2,7 @@
 
 > This page has moved: https://meshy-sc.github.io/TuneVision/privacy/
 
-**Last Updated:** December 23, 2026
+**Last Updated:** December 30, 2026
 
 ## Overview
 
@@ -29,6 +29,7 @@ All your data remains entirely under your control:
 The App stores a small amount of non-personal data locally on your device:
 
 - **Free tries** — how many of the 10 free tries you have used on each instrument you don't own.
+- **Settings** — whether Sound Effects and Haptics are on (from version 26.0.12).
 - **Pan flute's animal** — which animal hopped along the pan flute last, so that the next visit brings another one.
 - **Review prompt** — to choose a good moment: which instruments you have played, the dates (day, month, year) of up to 14 days on which you played, and which version last asked for a review and when.
 - **Purchase records** — managed entirely by Apple through StoreKit. No payment or billing information is accessible to the App.
@@ -65,7 +66,7 @@ We do **not**:
 Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
 
 - **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
-- **How it is used:** for a player under 13, the App never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How it is used:** the law makes the App ask. From version 26.0.12, the App does nothing with the answer: the game is the same for every player. In version 26.0.11, the review prompt is off for a player under 13; nothing else depends on the answer.
 - **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
 
 Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
@@ -73,8 +74,6 @@ Apple handles your age information under [Apple's Privacy Policy](https://www.ap
 ## Children's Privacy
 
 TuneVision does not collect personal information from anyone, including children under 13. It is rated 4+ on the App Store.
-
-Where iOS tells the App that a player is under 13, the review prompt is off (see "Your Age Range").
 
 ## Emails You Send Us
 
